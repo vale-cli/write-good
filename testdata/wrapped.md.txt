@@ -1,0 +1,10 @@
+../wrapped.md:6:1:write-good.So:'So' adds no meaning
+../wrapped.md:6:17:write-good.E-Prime:'were' is a form of 'to be'
+../wrapped.md:10:7:write-good.E-Prime:'are' is a form of 'to be'
+../wrapped.md:12:1:write-good.ThereIs:'There are' is unnecessary verbiage
+../wrapped.md:12:7:write-good.E-Prime:'are' is a form of 'to be'
+../wrapped.md:13:26:write-good.ThereIs:'there are' is unnecessary verbiage
+../wrapped.md:14:1:write-good.E-Prime:'are' is a form of 'to be'
+../wrapped.md:16:3:write-good.So:'So' adds no meaning
+../wrapped.md:21:1:write-good.So:'So' adds no meaning
+../wrapped.md:22:7:write-good.E-Prime:'is' is a form of 'to be'

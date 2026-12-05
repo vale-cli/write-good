@@ -4,5 +4,6 @@ message: "'%s' adds no meaning"
 ignorecase: true
 nonword: true
 level: error
+scope: sentence
 tokens:
-  - (?<=(?:^|[.;!?])[^\S\n]*)so\b(?=[^\n.;!?]+[.;!?])
+  - (?<=(?:\A|;)\s*)so\b(?=[^.;!?]+[.;!?])

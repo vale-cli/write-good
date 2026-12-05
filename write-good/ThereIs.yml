@@ -4,5 +4,6 @@ message: "'%s' is unnecessary verbiage"
 ignorecase: true
 nonword: true
 level: error
+scope: sentence
 tokens:
-  - (?<=(?:^|[.;!?])[^\S\n]*)there[^\S\n](?:is|are)\b(?=[^\n.;!?]*[.;!?])
+  - (?<=(?:\A|;)\s*)there\s(?:is|are)\b(?=[^.;!?]*[.;!?])

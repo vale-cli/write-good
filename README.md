@@ -51,6 +51,10 @@ and column, except:
   and reads through inline markup such as `**bold**`.
 - `write-good` folds two findings on the same words into one line. Vale
   reports one per rule.
+- `write-good` ends a sentence at the end of its line. The style lets Vale
+  find the sentences, so `So` and `ThereIs` follow one that wraps: a line
+  that happens to begin with `so` is not reported, and a sentence that ends
+  on a later line is.
 - When more than one space leads a sentence, `write-good` places `So` and
   `ThereIs` one character into the gap. Vale reports where the word is.
 
@@ -61,7 +65,7 @@ $ cd script
 $ npm install
 $ npm run generate   # rewrite write-good/*.yml and fixtures/phrases.md
 $ cd ..
-$ ./test.sh          # compare with the golden file, then with write-good itself
+$ ./test.sh          # compare with the golden files, then with write-good itself
 ```
 
 To move to a newer `write-good`, change its version in `script/package.json`

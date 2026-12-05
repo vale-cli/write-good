@@ -24,10 +24,10 @@ function write(name, rule) {
   )
 }
 
-// A sentence, to write-good, is what sits between two runs of `.;!?` on one
-// line, so a line that never reaches one has no sentences.
-const START = String.raw`(?<=(?:^|[.;!?])[^\S\n]*)`
-const END = String.raw`(?=[^\n.;!?]*[.;!?])`
+// Vale finds the sentences, so one may wrap across lines. write-good also
+// starts one after a semicolon, and wants each to reach a `.;!?`.
+const START = String.raw`(?<=(?:\A|;)\s*)`
+const END = String.raw`(?=[^.;!?]*[.;!?])`
 
 write('Weasel', {
   extends: 'existence',
@@ -60,7 +60,8 @@ write('So', {
   ignorecase: true,
   nonword: true,
   level: 'error',
-  tokens: [String.raw`${START}so\b(?=[^\n.;!?]+[.;!?])`]
+  scope: 'sentence',
+  tokens: [String.raw`${START}so\b(?=[^.;!?]+[.;!?])`]
 })
 
 write('ThereIs', {
@@ -69,7 +70,8 @@ write('ThereIs', {
   ignorecase: true,
   nonword: true,
   level: 'error',
-  tokens: [String.raw`${START}there[^\S\n](?:is|are)\b${END}`]
+  scope: 'sentence',
+  tokens: [String.raw`${START}there\s(?:is|are)\b${END}`]
 })
 
 write('Passive', {
