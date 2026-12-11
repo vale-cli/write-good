@@ -16,6 +16,11 @@ const source = `write-good ${version('write-good')}`
 // Each entry is a piece of a regular expression, as write-good uses it.
 const unique = (list) => [...new Set(list)]
 
+// write-good reports a word under every check that lists it. Here one rule
+// keeps each, the one that says the most about it: a weasel word or a wordy
+// one is not also an adverb, and a cliche is not also wordy.
+const owned = (word, ...lists) => lists.some((list) => list.includes(word))
+
 function write(name, rule) {
   const text = yaml.dump(rule, {lineWidth: -1, quotingType: '"'})
   fs.writeFileSync(
@@ -91,7 +96,14 @@ write('Adverbs', {
   message: "'%s' can weaken meaning",
   ignorecase: true,
   level: 'warning',
-  tokens: [...unique(adverb.adverbs).map((a) => `${a}y`), ...adverb.weakens]
+  // A word another rule keeps is left to it, except where that rule
+  // stands down: Weasel after `too`, and TooWordy after a hyphen.
+  tokens: [...unique(adverb.adverbs).map((a) => `${a}y`), ...adverb.weakens].flatMap((a) => {
+    if (weasel.exceptions.includes(a)) return [`(?<=(?-i:too) )${a}`]
+    if (owned(a, weasel.weasels)) return []
+    if (owned(a, wordy.wordyWords)) return [`(?<=-)${a}`]
+    return [a]
+  })
 })
 
 // write-good allows any whitespace between the words of a phrase, which is
@@ -102,7 +114,7 @@ write('TooWordy', {
   ignorecase: true,
   level: 'warning',
   raw: ['(?<!-)'],
-  tokens: unique(wordy.wordyWords)
+  tokens: unique(wordy.wordyWords).filter((w) => !owned(w, cliche.cliches))
 })
 
 write('Cliches', {

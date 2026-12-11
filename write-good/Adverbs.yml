@@ -8,7 +8,7 @@ tokens:
   - accidentally
   - additionally
   - allegedly
-  - alternatively
+  - (?<=-)alternatively
   - angrily
   - anxiously
   - approximately
@@ -29,11 +29,9 @@ tokens:
   - carelessly
   - cautiously
   - cheerfully
-  - clearly
   - closely
   - coldly
-  - completely
-  - consequently
+  - (?<=-)consequently
   - correctly
   - courageously
   - crinkly
@@ -57,10 +55,7 @@ tokens:
   - especially
   - eventually
   - exactly
-  - exceedingly
-  - exclusively
-  - extremely
-  - fairly
+  - (?<=-)exclusively
   - faithfully
   - fatally
   - fiercely
@@ -92,13 +87,11 @@ tokens:
   - ingeniously
   - innocently
   - inquisitively
-  - interestingly
   - irritably
   - jiggly
   - joyously
   - justly
   - kindly
-  - largely
   - lately
   - lazily
   - likely
@@ -108,11 +101,10 @@ tokens:
   - loudly
   - luckily
   - madly
-  - many
+  - (?<=(?-i:too) )many
   - mentally
   - mildly
   - mortally
-  - mostly
   - mysteriously
   - neatly
   - nervously
@@ -130,7 +122,7 @@ tokens:
   - poorly
   - powerfully
   - presumably
-  - previously
+  - (?<=-)previously
   - promptly
   - punctually
   - quarterly
@@ -142,9 +134,7 @@ tokens:
   - recently
   - recklessly
   - regularly
-  - relatively
   - reluctantly
-  - remarkably
   - repeatedly
   - rightfully
   - roughly
@@ -157,7 +147,6 @@ tokens:
   - sharply
   - shortly
   - shyly
-  - significantly
   - silently
   - simply
   - sleepily
@@ -172,10 +161,8 @@ tokens:
   - stealthily
   - sternly
   - stupidly
-  - substantially
   - successfully
   - suddenly
-  - surprisingly
   - suspiciously
   - swiftly
   - tenderly
@@ -187,7 +174,6 @@ tokens:
   - unexpectedly
   - unfortunately
   - usually
-  - very
   - victoriously
   - violently
   - vivaciously

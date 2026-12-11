@@ -57,7 +57,15 @@ function original(file) {
       })
     }
   }
-  return found
+  // The style folds a span two checks share into the one that says more,
+  // as generate.mjs leaves the word out of the other rule.
+  const at = (f, rule) =>
+    found.some((o) => o.rule === rule && o.line === f.line && o.col === f.col && o.text === f.text)
+  return found.filter(
+    (f) =>
+      !(f.rule === 'Adverbs' && (at(f, 'Weasel') || at(f, 'TooWordy'))) &&
+      !(f.rule === 'TooWordy' && at(f, 'Cliches'))
+  )
 }
 
 function vale(list) {

@@ -20,14 +20,10 @@
 ../edges.md:11:13:write-good.TooWordy:'It is' is wordy or unneeded
 ../edges.md:11:16:write-good.E-Prime:'is' is a form of 'to be'
 ../edges.md:11:19:write-good.E-Prime:'is' is a form of 'to be'
-../edges.md:13:5:write-good.Adverbs:'many' can weaken meaning
 ../edges.md:13:5:write-good.Weasel:'many' is a weasel word
-../edges.md:13:40:write-good.Adverbs:'many' can weaken meaning
 ../edges.md:13:40:write-good.Weasel:'many' is a weasel word
 ../edges.md:13:57:write-good.Weasel:'few' is a weasel word
-../edges.md:14:1:write-good.Adverbs:'many' can weaken meaning
 ../edges.md:14:1:write-good.Weasel:'many' is a weasel word
-../edges.md:14:21:write-good.Adverbs:'many' can weaken meaning
 ../edges.md:14:21:write-good.Weasel:'many' is a weasel word
 ../edges.md:16:1:write-good.TooWordy:'It was' is wordy or unneeded
 ../edges.md:16:4:write-good.E-Prime:'was' is a form of 'to be'
@@ -61,10 +57,8 @@
 ../edges.md:25:27:write-good.E-Prime:'that’s' is a form of 'to be'
 ../edges.md:25:40:write-good.E-Prime:'It’s' is a form of 'to be'
 ../edges.md:25:45:write-good.E-Prime:'what's' is a form of 'to be'
-../edges.md:27:1:write-good.Adverbs:'Clearly' can weaken meaning
 ../edges.md:27:1:write-good.Weasel:'Clearly' is a weasel word
 ../edges.md:27:14:write-good.E-Prime:'is' is a form of 'to be'
-../edges.md:27:17:write-good.Adverbs:'very' can weaken meaning
 ../edges.md:27:17:write-good.Weasel:'very' is a weasel word
 ../edges.md:27:22:write-good.Adverbs:'quickly' can weaken meaning
 ../edges.md:27:40:write-good.TooWordy:'it is' is wordy or unneeded
